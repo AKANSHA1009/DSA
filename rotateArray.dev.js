@@ -19,6 +19,8 @@ var inputArray = [1, 2, 3, 4, 5];
 var rotateSteps = 2;
 var result = rotateArray(inputArray, rotateSteps);
 console.log("Rotated Array: " + result); // Output: [4, 5, 1, 2, 3]
+
+
 // // Brute Force Approach to rotate the array to the right by 'k' steps
 // function rotateArrayBruteForce(arr, k) {
 //     let n = arr.length;

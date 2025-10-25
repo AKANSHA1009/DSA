@@ -14,6 +14,8 @@ function isPalindrome(str) {
 var inputString = "A man, a plan, a canal, Panama";
 var result = isPalindrome(inputString);
 console.log(result); // Output: true
+
+
 // // Brute force method to check if a string is a palindrome (without Math.floor)
 // function isPalindrome(str) {
 //     // Loop through half of the string

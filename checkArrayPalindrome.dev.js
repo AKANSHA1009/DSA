@@ -19,6 +19,11 @@ function isPalindromeBruteForce(arr) {
 var inputArray = [1, 2, 3, 2, 1];
 var result = isPalindromeBruteForce(inputArray);
 console.log(result); // Output: true
+
+
+
+
+
 // // Brute Force approach to check if an array is a palindrome using a while loop
 // function isPalindromeWhileLoop(arr) {
 //     let left = 0;  // Pointer at the start

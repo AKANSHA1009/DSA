@@ -39,6 +39,8 @@ console.log(toAcronym("Portable Network Graphics")); // Output: "PNG"
 console.log(toAcronym("random access memory")); // Output: "RAM"
 
 console.log(toAcronym("  National Aeronautics and Space Administration  ")); // Output: "NASA"
+
+
 //brute force
 //   function toAcronymBruteForce(sentence) {
 //     let acronym = "";

@@ -15,6 +15,8 @@ function isOnlyDigitsBrute(str) {
 console.log(isOnlyDigitsBrute("987654")); // true
 
 console.log(isOnlyDigitsBrute("98a654")); // false
+
+
 // 2nd Approach
 //   function isOnlyDigits(str) {
 //     return /^\d+$/.test(str);

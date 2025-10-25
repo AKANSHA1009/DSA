@@ -15,6 +15,8 @@ function reverseWords(sentence) {
 var inputSentence = "Hello World from JavaScript";
 var result = reverseWords(inputSentence);
 console.log(result); // Output: "JavaScript from World Hello"
+
+
 // // Optimal method to reverse words in a sentence
 // function reverseWords(sentence) {
 //     // Convert the sentence to an array of characters

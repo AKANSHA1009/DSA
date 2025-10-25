@@ -1,5 +1,5 @@
 // Brute Force approach to count the frequency of each element
-function countFrequencyBruteForce(arr) {
+function countFrequency(arr) {
     let counted = [];  // Array to keep track of the elements we've already counted
     
     // Loop through each element of the array
@@ -28,7 +28,7 @@ function countFrequencyBruteForce(arr) {
 
 // Example usage:
 let inputArray = [1, 2, 2, 3, 4, 4, 4];
-countFrequencyBruteForce(inputArray);
+countFrequency(inputArray);
 
 
 

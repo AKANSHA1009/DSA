@@ -1,4 +1,4 @@
-"use strict";
+
 
 // Function to check if two strings are anagrams
 function areAnagrams(str1, str2) {
@@ -8,14 +8,16 @@ function areAnagrams(str1, str2) {
 
   if (str1.length !== str2.length) {
     return false;
-  } // Sort both strings and compare
+  }
 
+  // Sort both strings and compare
+  let sortedStr1 = str1.split('').sort().join('');
+  let sortedStr2 = str2.split('').sort().join('');
 
-  var sortedStr1 = str1.split('').sort().join('');
-  var sortedStr2 = str2.split('').sort().join(''); // Return true if the sorted strings are equal, false otherwise
-
+  // Return true if the sorted strings are equal, false otherwise
   return sortedStr1 === sortedStr2;
-} // Example usage:
+}
+
 
 
 var str1 = "Listen";

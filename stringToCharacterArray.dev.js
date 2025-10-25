@@ -7,11 +7,16 @@ function stringToCharArray(str) {
 
 var input = "hello";
 console.log(stringToCharArray(input)); // Output: [ 'h', 'e', 'l', 'l', 'o' ]
+
+
 //Method 2: Using Spread Operator [...]
 // function stringToCharArray(str) {
 //     return [...str];
 //   }
 //   console.log(stringToCharArray("world")); // Output: [ 'w', 'o', 'r', 'l', 'd' ]
+
+
+
 //brute force
 // function stringToCharArray(str) {
 //     const charArray = [];
